@@ -67,9 +67,12 @@ sky_surface=pygame.image.load('graphics/Sky.png')
 
 
 #player
-player_walk1=pygame.image.load('graphics/player/player_walk_1.png').convert_alpha()
-player_walk2=pygame.image.load('graphics/player/player_walk_2.png').convert_alpha()
-player_walking=[player_walk1,player_walk2]
+player_walk1=pygame.image.load('graphics/player/walk1.png').convert_alpha()
+player_walk2=pygame.image.load('graphics/player/walk2.png').convert_alpha()
+player_walk3=pygame.image.load('graphics/player/walk3.png').convert_alpha()
+player_walk4=pygame.image.load('graphics/player/walk4.png').convert_alpha()
+player_walk5=pygame.image.load('graphics/player/walk5.png').convert_alpha()
+player_walking=[player_walk1,player_walk2,player_walk4]
 player_index =0
 player_jumping=pygame.image.load('graphics/player/jump.png').convert_alpha()
 #sounds
